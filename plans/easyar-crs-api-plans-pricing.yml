@@ -30,7 +30,7 @@ promotions:
   - "Subscribe for 10 months and get 2 months free (annual)."
 enterprise_contact: support@easyar.com
 x-canonical:
-  generated: '2026-11-01'
+  generated: '2026-11-02'
   vocabulary: engine/economics/plans-canonical.yml
   models:
   - free
